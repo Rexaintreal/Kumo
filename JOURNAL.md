@@ -3,8 +3,63 @@ title: "Kumo"
 github: "https://github.com/Rexaintreal/Kumo"
 description: "A smart, expressive quadruped walking robot with ML and TTS, based on Sesame."
 created_at: "2026-11-19"
-total_time: "4.3h"
+total_time: "5.3h"
 ---
+
+
+## November 29, 2026: Finishing the schematic and passing ERC
+
+i Started at 2:30 pm and the goal was to finish the whole schematic today and it actually worked :D all the custom symbols were already done so this was mostly placing and wiring and then fighting with ERC
+
+### Power section done
+
+added GND and +5V on the buck output and put PWR_FLAGs on both nets so kicad knows they are powered on purpose. battery negative and the buck IN- also share the same GND with a junction dot
+
+![Power section done](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema8.png)
+
+### Standard libraries missing AGAIN
+
+searched for GND and got nothing T_T same problem as the switch yesterday, kicad was only loading my own kumo library and none of the standard ones. this time i didnt make my own symbols and just added the power library by hand in the library manager using the KICAD10_SYMBOL_DIR path. did the same for the Connector library later for the pin headers. still dont know why it does this but it works now :pray
+
+also pressed P instead of A when placing the S2 Mini and wondered why nothing showed up lol im new sorry heh, P is only for power symbols
+
+### ESP32-S2 Mini hooked up
+
+placed my S2 Mini symbol and connected 5V GND and 3V3 to the power nets. kicad matches power symbols by name so i didnt need any wire from the buck to the S2 Mini
+
+![S2 Mini power](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema9.png)
+
+### Servo headers
+
+made one 3 pin header with signal on pin 1, +5V in the middle and GND on the bottom (same as the Sesame guide) then copy pasted it 7 times. at first all 8 had the same SERVO0 label which would have connected every servo to one pin so i renamed them SERVO0 to SERVO7. then i put the same labels on the S2 Mini pins, IO1 2 4 6 8 10 13 14 just like the Sesame firmware so i dont have to change any pins in the code
+
+![Servo headers and labels](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema10.png)
+
+### OLED
+
+last connection, a 4 pin header with GND +3V3 SCL and SDA. SDA goes to IO33 and SCL goes to IO35. used 3.3V instead of 5V for the OLED so the I2C lines stay at 3.3V which is safer for the ESP32. need to check the pin order on the real OLED when it arrives because some modules put VCC first
+
+![S2 Mini pin labels and OLED](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema11.png)
+
+### Cleaning it up
+
+drew dashed boxes around Power MCU Servo connectors and OLED and added some notes: set the LM2596 to 5.1V before connecting anything, battery pinout is provisional and switch the robot off while flashing over USB
+
+![Full schematic](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema12.png)
+
+### ERC
+
+first run gave 3 errors but it was really just one problem. the GND wire next to the S2 Mini looked connected but wasnt landing on the pin end so the pin and the GND symbol were both floating. deleted the wire and drew it again and ERC came back with 0 errors and 0 warnings YAYYY
+
+![ERC passed](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema13.png)
+
+exported the schematic as a [PDF](https://github.com/Rexaintreal/Kumo/blob/main/schematics/kumo.pdf) and all the kicad project files are in the schematics folder
+
+### 3D MODELING HELL YEAH!
+
+schematic is done!! now i can start the 3D parts, still need to measure the real battery when it arrives and check the connector pinout with a multimeter
+
+**Total time spent: 1h**
 
 ## November 28, 2026: Wiring the power section
 
