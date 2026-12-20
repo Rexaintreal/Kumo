@@ -3,8 +3,31 @@ title: "Kumo"
 github: "https://github.com/Rexaintreal/Kumo"
 description: "A smart, expressive quadruped walking robot with ML and TTS, based on Sesame."
 created_at: "2026-11-19"
-total_time: "5.3h"
+total_time: "5.4h"
 ---
+
+## December 21, 2026: Taking a break from Kumo for now
+
+i'm taking a pause on Kumo because i have end sems till dec 22 and i'm also in the middle of another fabricate project, Amuleto, which has a birthday deadline on Jan 6. i'm not dropping Kumo, i'll be coming back to it in jan frs frs trust :pray
+
+### Where it stands
+
+- BOM is done, except the 3D printing cost
+- schematic is done and passes ERC with 0 errors and 0 warnings, exported as a PDF in the schematics folder
+- still to check once the battery arrives: the real battery specs and the connector pinout with a multimeter
+- not started: the 3D model
+
+![Kumo schematic](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema12.png)
+
+### Why the 3D model is the hard part
+
+
+I am confused between actually redesigning the whole body which is hectic and i am not very great at 3d modeling also the already provided original case and 3d files are great but we need to edit it based on our battery dimension and i wanted to make it differnet not just a copy like even adding some extra touch ups works yeah so um let's see i want the hackclub branding maybe my name idk ill figure it out this will take time
+
+the printing will be done by a print on demand service in my city, so i'll need the CAD finished before i can get a quote.
+
+
+**Total time spent: 0.1 h**
 
 
 ## November 29, 2026: Finishing the schematic and passing ERC
