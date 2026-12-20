@@ -3,31 +3,65 @@ title: "Kumo"
 github: "https://github.com/Rexaintreal/Kumo"
 description: "A smart, expressive quadruped walking robot with ML and TTS, based on Sesame."
 created_at: "2026-11-19"
-total_time: "5.4h"
+total_time: "5.8h"
 ---
 
-## December 21, 2026: Taking a break from Kumo for now
+## December 21, 2026: Starting the 3D model, then taking a break from Kumo
 
-i'm taking a pause on Kumo because i have end sems till dec 22 and i'm also in the middle of another fabricate project, Amuleto, which has a birthday deadline on Jan 6. i'm not dropping Kumo, i'll be coming back to it in jan frs frs trust :pray
+i finally started the 3D model for Kumo and forgot to journal it, so this entry covers that and why i'm pausing the project right after.
+
+### Importing the Sesame files
+
+i imported the original Sesame STL files into Onshape: the three top covers (no ears, enclosed and cat), the bottom cover, the internal frame, the legs (L1 to L4 and R1 to R4) and a couple of the magnetic parts. 
+
+![Sesame files imported into Onshape](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad1.png)
+
+### Opening the top cover
+
+STL files are meshes, so the cover is made of triangles instead of normal features. that's why the Features list only shows Import 1 and every surface is covered in triangle edges. 
+
+![Top cover imported](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad2.png)
+
+### Making a plane and adding the Hack Club logo
+
+i made Plane 1 next to the cover so i'd have something to sketch on.
+
+![Plane 1 added](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad3.png)
+
+then i started Sketch 1 on that plane and inserted the Hack Club icon to see where the logo could go on the cover.
+
+![Logo placed in the sketch](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad4.png)
+
+i went through several versions of the image (icon-rounded, 2 and 3) before it looked right. it was inverted and upside down ig
+
+![Logo on the top of the cover](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad5.png)
+
+### Trying to trace the logo
+
+i started tracing the "h" with a spline so it could turn into real geometry for the cover, but i didn't finish it. i was stopped mid way because i realized i needed to study and paused the thing
+
+![Tracing the h](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad6.png)
 
 ### Where it stands
 
 - BOM is done, except the 3D printing cost
 - schematic is done and passes ERC with 0 errors and 0 warnings, exported as a PDF in the schematics folder
+- 3D model: started. i imported the Sesame STLs into Onshape and began placing the Hack Club logo on the top cover, but it's not finished
 - still to check once the battery arrives: the real battery specs and the connector pinout with a multimeter
-- not started: the 3D model
 
 ![Kumo schematic](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/schema12.png)
 
 ### Why the 3D model is the hard part
 
-
 I am confused between actually redesigning the whole body which is hectic and i am not very great at 3d modeling also the already provided original case and 3d files are great but we need to edit it based on our battery dimension and i wanted to make it differnet not just a copy like even adding some extra touch ups works yeah so um let's see i want the hackclub branding maybe my name idk ill figure it out this will take time
 
 the printing will be done by a print on demand service in my city, so i'll need the CAD finished before i can get a quote.
 
+### Taking a break
 
-**Total time spent: 0.1 h**
+i'm taking a pause on Kumo because i have end sems till dec 22 and i'm also in the middle of another fabricate project, Amuleto, which has a birthday deadline on Jan 6. i'm not dropping Kumo, i'll be coming back to it in jan frs frs trust :pray
+
+**Total time spent: 0.5h**
 
 
 ## November 29, 2026: Finishing the schematic and passing ERC
