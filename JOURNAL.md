@@ -3,8 +3,44 @@ title: "Kumo"
 github: "https://github.com/Rexaintreal/Kumo"
 description: "A smart, expressive quadruped walking robot with ML and TTS, based on Sesame."
 created_at: "2026-11-19"
-total_time: "5.8h"
+total_time: "6.8h"
 ---
+
+
+## January 1, 2027: The Hack Club "h" is on the top cover!
+ 
+NEW YEAR NEW ME BUT OLD PROJECTS!! back to kumo :D last time i was tracing the logo by hand on the STL mesh. this time i switched to the Sesame STEP file, which has the whole robot and is way easier to edit
+ 
+![Full Sesame assembly in Onshape](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad7.png)
+ 
+the import wasnt smooth. one try failed with faulty geometry and the other one came in with errors, so i used that one
+ 
+![Import notifications](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad8.png)
+ 
+instead of tracing, i got the "h" from the logo SVG converted into a DXF and inserted it into a sketch. it came in HUGE the first time
+ 
+![Logo way too big](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad9.png)
+ 
+fixed the size, rotated it and placed it on the flat part of the top cover
+ 
+![Logo placed on the cover](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad10.png)
+ 
+then extruded it so it sticks out from the cover. happy with how it looks, skipping my name for now
+ 
+![Raised h on the top cover](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/cad11.png)
+ 
+### Getting the print quote
+
+uploaded all 11 parts to Kura Prints (PLA, Lagoon blue, 0.2mm, 10% infill, 2 walls, supports only on the top cover). L3 and L4 got rejected for having 3 separate parts, so AI helped me clean them into single pieces. the top cover had some tiny loose bits from the import which got cleaned too
+
+![L3 and L4 upload error](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/print_error.png)
+
+quote is ₹232.23 for the parts + ₹94.21 delivery = **₹326.44**. added it to the BOM, so the new total is about $48.31 or ₹4521. not ordering yet
+
+![Print quote](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/print_quote.png)
+ 
+**Total time spent: 1.0h**
+
 
 ## December 21, 2026: Starting the 3D model, then taking a break from Kumo
 

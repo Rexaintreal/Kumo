@@ -16,5 +16,6 @@ Male Pin Header Strip,Cut into 8x 3-pin servo headers,3,0.1,0.3,10,30,https://ro
 JST SM 4-pin Connector with 15cm Wire (match gender to battery plug),"Mates with the battery 4-pin plug, solder the other end to the switch and buck converter input",1,0.21,0.21,20,20,https://kitsguru.com/products/4p-male-cable-length-15cm-sm-pair-cable
 M2 x 5 mm Screws (SS304 Phillips pan head),"Plastic joints, OLED retention, motor mounts, covers",40,0.02,0.86,2,80,https://onlyscrews.in/products/m2-x-6mm-phillips-pan-head-ss-304-screw
 M2.5 x 5 mm Machine Screws (black oxide),Servo horn attachment to servo shafts only,10,0.05,0.47,4.4,44,https://onlyscrews.in/products/m2-5-x-5mm-phillips-round-head-laptop-screw
-3D Printed Parts (set),"11 parts: internal frame, top cover, bottom cover, joints R1-R4 and L1-L4. TBD: source/print decision",1,,,,,
-,,,Grand Total,44.82,,4194.15,
+3D Printed Parts (set),"11 parts in PLA: internal frame, top cover with Hack Club h, bottom cover, joints R1-R4 and L1-L4. Kura Prints quote on 1 Jan 2027",1,2.48,2.48,232.23,232.23,https://kuraprints.xyz/print
+3D Print Shipping,"Kura Prints delivery and handling, quoted 1 Jan 2027. Update when ordering",1,1.01,1.01,94.21,94.21,https://kuraprints.xyz/shipping
+,,,Grand Total,48.31,,4520.59,

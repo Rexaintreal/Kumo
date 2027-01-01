@@ -6,7 +6,7 @@
 
 Kumo (japanese for spider) is a four-legged walking robot based on the open-source [Sesame Robot](https://github.com/dorianborian/sesame-robot) by Dorian Todd. It adds a machine learning model and text-to-speech so it can listen talk and react plus a custom OLED face (diff from the original), new animations, Hack Club branding and a redesigned 3D-printed body!!!
 
-> Situation rn: BOM and schematic are done, doing the CAD for the body and legs next
+> Situation rn: BOM, schematic and CAD are done and i have a print quote, firmware is next
 
 ## Schematic
 
@@ -18,7 +18,7 @@ Servos use the same ESP32-S2 Mini pins as the Sesame firmware (1 2 4 6 8 10 13 1
 
 ## BOM
 
-Its in [BOM.csv](BOM.csv), about $44.82 without the 3D prints. No mic or speaker in v1 so ML and TTS come later
+Its in [BOM.csv](BOM.csv), about $48.31 including the 3D prints and delivery. No mic or speaker in v1 so ML and TTS come later
 
 ## Journal
 
