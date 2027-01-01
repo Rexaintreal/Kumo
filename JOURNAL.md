@@ -38,6 +38,10 @@ uploaded all 11 parts to Kura Prints (PLA, Lagoon blue, 0.2mm, 10% infill, 2 wal
 quote is ₹232.23 for the parts + ₹94.21 delivery = **₹326.44**. added it to the BOM, so the new total is about $48.31 or ₹4521. not ordering yet
 
 ![Print quote](https://raw.githubusercontent.com/Rexaintreal/Kumo/main/assets/print_quote.png)
+
+### Firmware
+
+added the original [Sesame firmware](https://github.com/dorianborian/sesame-robot) by Dorian Todd (Apache-2.0) to the firmware folder. its already set to the S2 Mini pins (servos 1 2 4 6 8 10 13 14, OLED SDA 33 SCL 35), same as my schematic, so no code changes. not compiled or tested yet, will do that when i have Arduino IDE working and the parts
  
 **Total time spent: 1.0h**
 
